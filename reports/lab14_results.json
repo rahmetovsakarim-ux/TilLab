@@ -1,0 +1,261 @@
+{
+  "method": "Damerau-Levenshtein fallback",
+  "context": "Not evaluated; model required. See lab14/README.md",
+  "metrics": {
+    "precision": 0.5556,
+    "recall": 1.0,
+    "correction_accuracy": 0.75,
+    "unnecessary_changes": 0.1974,
+    "ms_per_sentence": 3.31
+  },
+  "rows": [
+    {
+      "text": "Мен казак тілін үйренемін.",
+      "expected": "Мен қазақ тілін үйренемін.",
+      "actual": "Мен қазақ білім үйренемін.",
+      "ok": false,
+      "missing_gold_forms": [],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Бүгін кун жылы.",
+      "expected": "Бүгін күн жылы.",
+      "actual": "Бүгін күн жылы.",
+      "ok": true,
+      "missing_gold_forms": [],
+      "reason": "Matches reference"
+    },
+    {
+      "text": "Мен ктап оқимын.",
+      "expected": "Мен кітап оқимын.",
+      "actual": "Мен кітап оқимын.",
+      "ok": true,
+      "missing_gold_forms": [],
+      "reason": "Matches reference"
+    },
+    {
+      "text": "Сен мектепке барасын.",
+      "expected": "Сен мектепке барасың.",
+      "actual": "Сен мектепке барамын.",
+      "ok": false,
+      "missing_gold_forms": [
+        "барасың"
+      ],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Мен мәтін жаздм.",
+      "expected": "Мен мәтін жаздым.",
+      "actual": "Мен мәтін жаздым.",
+      "ok": true,
+      "missing_gold_forms": [],
+      "reason": "Matches reference"
+    },
+    {
+      "text": "Ол жаксы адам.",
+      "expected": "Ол жақсы адам.",
+      "actual": "Ол жақсы адам.",
+      "ok": true,
+      "missing_gold_forms": [],
+      "reason": "Matches reference"
+    },
+    {
+      "text": "Менің досм келді.",
+      "expected": "Менің досым келді.",
+      "actual": "Менің дос келді.",
+      "ok": false,
+      "missing_gold_forms": [
+        "досым"
+      ],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Біз бірге жүмыс істейміз.",
+      "expected": "Біз бірге жұмыс істейміз.",
+      "actual": "Біз бірге жұмыс істеймін.",
+      "ok": false,
+      "missing_gold_forms": [],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Ол жаңа сәз айтты.",
+      "expected": "Ол жаңа сөз айтты.",
+      "actual": "Ол жаңа сіз айтты.",
+      "ok": false,
+      "missing_gold_forms": [],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Сенің уйің үлкен.",
+      "expected": "Сенің үйің үлкен.",
+      "actual": "Сенің уйің үлкен.",
+      "ok": false,
+      "missing_gold_forms": [
+        "үйің"
+      ],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Бүгінгі сабақ кызықты.",
+      "expected": "Бүгінгі сабақ қызықты.",
+      "actual": "Бүгін сабақ қызықты.",
+      "ok": false,
+      "missing_gold_forms": [],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Мен сурақ қойдым.",
+      "expected": "Мен сұрақ қойдым.",
+      "actual": "Мен сұрақ оқыдым.",
+      "ok": false,
+      "missing_gold_forms": [],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Ол агылшын тілін үйренеді.",
+      "expected": "Ол ағылшын тілін үйренеді.",
+      "actual": "Ол ағылшын білім үйренді.",
+      "ok": false,
+      "missing_gold_forms": [],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Кітапахна ашық.",
+      "expected": "Кітапхана ашық.",
+      "actual": "Кітапхана ашық.",
+      "ok": true,
+      "missing_gold_forms": [],
+      "reason": "Matches reference"
+    },
+    {
+      "text": "Ол білімді окушы.",
+      "expected": "Ол білімді оқушы.",
+      "actual": "Ол білімді оқушы.",
+      "ok": true,
+      "missing_gold_forms": [],
+      "reason": "Matches reference"
+    },
+    {
+      "text": "Қалада коп адам бар.",
+      "expected": "Қалада көп адам бар.",
+      "actual": "Қалада көп адам бір.",
+      "ok": false,
+      "missing_gold_forms": [],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Мен суды иштім.",
+      "expected": "Мен суды іштім.",
+      "actual": "Мен сары ешкім.",
+      "ok": false,
+      "missing_gold_forms": [
+        "іштім"
+      ],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Аспан кок.",
+      "expected": "Аспан көк.",
+      "actual": "Сан көк.",
+      "ok": false,
+      "missing_gold_forms": [],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Біз ертнң барамыз.",
+      "expected": "Біз ертең барамыз.",
+      "actual": "Біз ертең барамын.",
+      "ok": false,
+      "missing_gold_forms": [],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Ол кіттап алды.",
+      "expected": "Ол кітап алды.",
+      "actual": "Ол кітап алды.",
+      "ok": true,
+      "missing_gold_forms": [],
+      "reason": "Matches reference"
+    },
+    {
+      "text": "Мен кітап оқимын.",
+      "expected": "Мен кітап оқимын.",
+      "actual": "Мен кітап оқимын.",
+      "ok": true,
+      "missing_gold_forms": [],
+      "reason": "Matches reference"
+    },
+    {
+      "text": "Бүгін күн жылы.",
+      "expected": "Бүгін күн жылы.",
+      "actual": "Бүгін күн жылы.",
+      "ok": true,
+      "missing_gold_forms": [],
+      "reason": "Matches reference"
+    },
+    {
+      "text": "Біз бірге жұмыс істейміз.",
+      "expected": "Біз бірге жұмыс істейміз.",
+      "actual": "Біз бірге жұмыс істеймін.",
+      "ok": false,
+      "missing_gold_forms": [],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Ол жақсы адам.",
+      "expected": "Ол жақсы адам.",
+      "actual": "Ол жақсы адам.",
+      "ok": true,
+      "missing_gold_forms": [],
+      "reason": "Matches reference"
+    },
+    {
+      "text": "Мен сұрақ қойдым.",
+      "expected": "Мен сұрақ қойдым.",
+      "actual": "Мен сұрақ оқыдым.",
+      "ok": false,
+      "missing_gold_forms": [],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Мен қазақ тілін үйренемін.",
+      "expected": "Мен қазақ тілін үйренемін.",
+      "actual": "Мен қазақ білім үйренемін.",
+      "ok": false,
+      "missing_gold_forms": [],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Ол жаңа сөз айтты.",
+      "expected": "Ол жаңа сөз айтты.",
+      "actual": "Ол жаңа сөз айтты.",
+      "ok": true,
+      "missing_gold_forms": [],
+      "reason": "Matches reference"
+    },
+    {
+      "text": "Әсем кітап оқиды.",
+      "expected": "Әсем кітап оқиды.",
+      "actual": "Әсем кітап оқушы.",
+      "ok": false,
+      "missing_gold_forms": [],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    },
+    {
+      "text": "Трансформер мәтінді өңдейді.",
+      "expected": "Трансформер мәтінді өңдейді.",
+      "actual": "Трансформер мәтінді өңдейді.",
+      "ok": true,
+      "missing_gold_forms": [],
+      "reason": "Matches reference"
+    },
+    {
+      "text": "Сен мектепке барасың.",
+      "expected": "Сен мектепке барасың.",
+      "actual": "Сен мектепке барамын.",
+      "ok": false,
+      "missing_gold_forms": [],
+      "reason": "First candidate / dictionary coverage; names and terms may be false positives"
+    }
+  ]
+}

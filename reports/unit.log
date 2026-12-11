@@ -1,0 +1,17 @@
+test_workflow (test_api.API.test_workflow) ... ok
+test_abbreviation (test_core.Core.test_abbreviation) ... ok
+test_correct (test_core.Core.test_correct) ... ok
+test_empty (test_core.Core.test_empty) ... ok
+test_fallback (test_core.Core.test_fallback) ... ok
+test_long (test_core.Core.test_long) ... ok
+test_practice (test_core.Core.test_practice) ... ok
+test_rank (test_core.Core.test_rank) ... ok
+test_rouge (test_core.Core.test_rouge) ... ok
+test_spell (test_core.Core.test_spell) ... ok
+test_store (test_core.Core.test_store) ... ok
+test_words (test_core.Core.test_words) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.136s
+
+OK
